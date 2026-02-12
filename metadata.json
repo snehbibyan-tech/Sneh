@@ -1,0 +1,8 @@
+{
+  "name": "Livguard EV Subscription Management System",
+  "description": "A comprehensive enterprise application for E-rickshaw driver onboarding, asset lifecycle management, and inventory tracking for the Livguard EV subscription business.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
